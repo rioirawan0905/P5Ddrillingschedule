@@ -1,0 +1,6 @@
+{
+  "name": "Phase 5 Flight Tracker",
+  "description": "A specialized personnel management and flight request tracking system for Drilling Phase 5 operations, featuring automated on-duty scheduling and status monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
